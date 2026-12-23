@@ -46,7 +46,7 @@ Django = ">=5.2,<6.2"
 pyotp = "^2.9"
 fido2 = ">=2.2.1"
 cryptography = ">=49.0.0"
-sqlparse = "0.6.0"
+sqlparse = "0.6.1"
 
 [tool.poetry.group.dev.dependencies]
 pytest = ">=7,<10"
